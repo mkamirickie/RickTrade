@@ -1,0 +1,2 @@
+# RickTrade
+Trading waves
